@@ -1,0 +1,15 @@
+{
+    "scripts": {
+        "bot-ts": "ts-node-dev --respawn --transpile-only ./src/bot.ts",
+        "bot-tsnd": "tsnd --respawn ./src/bot.ts",
+        "bot": "node ./dist/bot.js"
+    },
+    "dependencies": {
+        "@google/genai": "^1.27.0",
+        "dotenv": "^17.2.3",
+        "grammy": "^1.38.3"
+    },
+    "devDependencies": {
+        "@types/node": "^24.9.1"
+    }
+}
